@@ -33,3 +33,4 @@ You need three entities from the "SmartThings" integration. (since my HA is inst
 7.) I'll then switch to the "Show Visual Editor" and change the layout from a column width of 12 to 6, save, and finish.
 
 ### Have fun with it.
+Mario
